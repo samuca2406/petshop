@@ -1,0 +1,25 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Arial', sans-serif; background: #f8f9fa; }
+
+.header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+.logo h1 { font-size: 2rem; }
+.nav { display: flex; gap: 2rem; }
+.nav-link { color: white; text-decoration: none; padding: 0.5rem 1rem; border-radius: 25px; transition: all 0.3s; }
+.nav-link:hover, .nav-link.active { background: rgba(255,255,255,0.2); }
+
+.main { min-height: 80vh; padding: 2rem; max-width: 1200px; margin: 0 auto; }
+.hero { text-align: center; padding: 3rem 0; background: white; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+.hero h2 { font-size: 3rem; margin-bottom: 1rem; }
+
+.filtro { display: flex; gap: 1rem; justify-content: center; margin: 2rem 0; }
+.filtro button { padding: 0.8rem 1.5rem; border: none; border-radius: 25px; background: #667eea; color: white; cursor: pointer; transition: all 0.3s; }
+.filtro button.active, .filtro button:hover { background: #764ba2; transform: translateY(-2px); }
+
+.pets-grid, .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem; }
+.pet-card, .service-card { background: white; border-radius: 20px; padding: 1.5rem; box-shadow: 0 10px 30px rgba(0,0,0,0.1); transition: transform 0.3s; }
+.pet-card:hover, .service-card:hover { transform: translateY(-10px); }
+.pet-card img { width: 100%; height: 200px; object-fit: cover; border-radius: 15px; }
+.tipo { display: inline-block; background: #667eea; color: white; padding: 0.3rem 1rem; border-radius: 20px; margin: 1rem 0; }
+.pet-card button, .service-card button { background: #28a745; color: white; border: none; padding: 0.8rem 2rem; border-radius: 25px; cursor: pointer; width: 100%; }
+
+.footer { background: #333; color: white; text-align: center; padding: 2rem; }
